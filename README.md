@@ -19,12 +19,12 @@ Get **`ccsk-setup-<version>.exe`** from the [latest release](https://github.com/
 - After you sign in, reopens every interrupted session as a tab in the terminal it ran in.
 - Lists every session Claude Code has run (status, folder, branch, first prompt, last activity); resume, rename or delete any of them.
 - Keeps each run as a snapshot that can be restored, named and pinned.
-- Checks for updates once a day and installs a new version in one click.
+- Checks for updates in the background (every 10 minutes by default), shows what is new, and installs a new version in one click.
 - English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Русский, Deutsch, Français, Español.
 
 ## Updates
 
-The app reads the latest release of this repository. To turn the daily check off: Settings → Updates.
+The app reads the latest release of this repository. Set the interval or turn the check off in Settings → Updates.
 
 ## License
 
